@@ -1,0 +1,6 @@
+{
+  "name": "Ellie - AI English Tutor",
+  "description": "Friendly AI English speaking coach for Indian learners with conversation practice, roleplay, daily micro-lessons, quizzes, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
